@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shutter Wedding</title>
+ <link rel="stylesheet" href="/output.css"> <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<body class="bg-gray-100 text-gray-800">
+<header class="bg-white">
+<div class="relative flex h-28 items-center justify-center">
+<a href="./Home.html" class="font-serif text-5xl italic">Shutter</a>
+<div class="absolute right-5 top-8 flex items-center gap-2">
+<a href="https://pinterest.com"  class="flex h-7 w-7 items-center justify-center bg-gray-800 font-bold text-white hover:bg-red-600">P</a>
+<a href="./Instagram.html" class="flex h-7 w-7 items-center justify-center bg-gray-800 font-bold text-white hover:bg-pink-500">◎</a>
+<a href="https://facebook.com" class="flex h-7 w-7 items-center justify-center bg-gray-800 font-bold text-white hover:bg-blue-900">f</a>
+<div class="group relative">
+<a href="#search" class="px-2 text-2xl" aria-label="Search">⌕</a>
+<div id="search" class="absolute right-0 top-9 z-20 hidden w-64 bg-white p-3 shadow-lg group-hover:block group-focus-within:block">
+<form action="#gallery" method="get" class="flex items-center gap-2">
+<input type="search" name="q" placeholder="Search photos..." class="w-full min-w-0 rounded-full border border-gray-300 px-3 py-2 text-sm outline-none">
+<button type="submit" class="rounded-full bg-[#c4e0e2] px-3 py-2 text-sm">Search</button>
+</form>
+<div class="relative mt-2">
+<input type="checkbox" id="search-options-toggle" class="peer sr-only">
+<label for="search-options-toggle" class="block cursor-pointer border border-gray-200 px-3 py-2 text-right text-sm">▼</label>
+<div class="absolute right-0 top-full z-30 hidden w-64 bg-white text-sm text-black shadow-lg peer-checked:block">
+<a href="#gallery" class="block whitespace-nowrap bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">This Photographer<br>All Photos On Zenfolio</a>
+<hr class="border-gray-300">
+<a href="https://zenfolio.com" target="_blank" class="block whitespace-nowrap bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">Browse Zenfolio</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<nav class="flex flex-wrap items-center justify-center bg-[#c4e0e2]">
+<a href="./Home.html" class="px-6 py-3 text-sm">HOME</a>
+<div class="group relative">
+<a href="#gallery" class="block bg-transparent px-6 py-3 text-sm text-gray-800 hover:bg-white hover:text-black focus:bg-white focus:text-black">
+PORTFOLIO <span>▼</span>
+</a>
+<div class="absolute left-0 top-full z-20 hidden w-52 bg-white text-black shadow-lg group-hover:block group-focus-within:block">
+<a href="./Wedding.html" class="block bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">Weddings</a>
+<a href="./Couples-Engagement.html" class="block bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">Couple Engagements</a>
+</div>
+</div>
+<a href="./Clientaccess.html" class="px-6 py-3 text-sm">CLIENT ACCESS</a>
+<div class="group relative">
+<a href="./globally.html" class="block bg-transparent px-6 py-3 text-sm text-gray-800 hover:bg-white hover:text-black focus:bg-white focus:text-black">
+THE PHOTOGRAPHERS <span>▼</span>
+</a>
+<div class="absolute left-0 top-full z-20 hidden w-52 bg-white text-black shadow-lg group-hover:block group-focus-within:block">
+<a href="./globally.html" class="block bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">The Photographers</a>
+<a href="./Clientaccess.html" class="block bg-white px-4 py-3 text-black hover:bg-[#c4e0e2] focus:bg-[#c4e0e2]">Contact</a>
+</div>
+</div>
+<a href="./Instagram.html" class="px-6 py-3 text-sm">INSTAGRAM</a>
+</nav>
+</header>
+<main class="mx-auto max-w-6xl px-4 py-7">
+<div class="mb-5">
+<input type="checkbox" id="select-toggle" class="peer sr-only">
+<div class="flex flex-wrap items-center justify-between gap-3 peer-checked:hidden">
+<div class="flex items-center gap-2 text-sm">
+<a href="./Home.html">HOME</a>
+<span>&gt;</span>
+<span>WEDDING</span>
+</div>
+<div class="flex items-center gap-2">
+<label for="select-toggle" class="cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">
+SELECT PHOTOS
+</label>
+<div class="relative">
+<input type="checkbox" id="slideshow-toggle" class="peer sr-only">
+<label for="slideshow-toggle" class="block cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">
+▶ SLIDESHOW
+</label>
+<div id="slideshow-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black bg-opacity-95 peer-checked:flex">
+<label for="slideshow-toggle" class="absolute right-6 top-3 cursor-pointer text-4xl text-white" aria-label="Close">×</label>
+<button type="button" id="slide-prev" class="absolute left-4 top-1/2 -translate-y-1/2 cursor-pointer px-4 py-2 text-5xl text-white opacity-75 hover:opacity-100" aria-label="Previous">‹</button>
+<div id="slideshow-track" class="flex h-4/5 w-4/5 items-center justify-center">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1400" alt="Slideshow photo 1" class="slide-item h-full w-full object-contain">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1400" alt="Slideshow photo 2" class="slide-item hidden h-full w-full object-contain">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1400" alt="Slideshow photo 3" class="slide-item hidden h-full w-full object-contain">
+<img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1400" alt="Slideshow photo 4" class="slide-item hidden h-full w-full object-contain">
+<img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=1400" alt="Slideshow photo 5" class="slide-item hidden h-full w-full object-contain">
+</div>
+<button type="button" id="slide-next" class="absolute right-4 top-1/2 -translate-y-1/2 cursor-pointer px-4 py-2 text-5xl text-white opacity-75 hover:opacity-100" aria-label="Next">›</button>
+<div id="slide-counter" class="absolute bottom-4 left-1/2 -translate-x-1/2 text-sm text-white">1 / 5</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hidden flex-wrap items-center justify-end gap-2 peer-checked:flex">
+<a href="#favorites" class="cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">
+ADD TO FAVORITES
+</a>
+<a href="#gallery" class="cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">
+DOWNLOAD
+</a>
+<label for="select-toggle" class="cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">
+CANCEL
+</label>
+</div>
+<div class="mt-4 hidden flex-wrap items-center justify-between gap-2 text-sm peer-checked:flex">
+<div>
+<span>Select:</span>
+<a href="#gallery" class="ml-1 text-teal-700 underline">All</a>
+<span class="mx-1">|</span>
+<a href="#gallery" class="text-teal-700 underline">None</a>
+</div>
+<div class="font-medium">CLICK PHOTOS TO SELECT</div>
+<div class="text-gray-700">0 of 15 selected</div>
+</div>
+</div>
+<section id="gallery" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<a href="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Engagement photo 1" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Engagement photo 2" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Engagement photo 3" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=700" alt="Engagement photo 4" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=700" alt="Engagement photo 5" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700" alt="Engagement photo 6" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1529636798458-92182e662485?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=700" alt="Engagement photo 7" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700" alt="Engagement photo 8" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=700" alt="Engagement photo 9" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=700" alt="Engagement photo 10" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?w=700" alt="Engagement photo 11" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700" alt="Engagement photo 12" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Engagement photo 13" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700" alt="Engagement photo 14" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700" alt="Engagement photo 15" class="h-64 w-full object-cover"></a>
+</section>
+<section id="favorites" class="mt-8 bg-[#e3f0f0] p-4">
+<h2 class="text-lg font-bold">Favorites</h2>
+<p class="mt-2 text-sm">Your favorite photos will appear here.</p>
+</section>
+<div id="client"></div>
+<div id="photographers"></div>
+<div id="contact"></div>
+</main>
+<script src="/js/app.js"></script>
+<script>
+  (function () {
+    const toggle = document.getElementById("slideshow-toggle");
+    const slides = Array.from(document.querySelectorAll(".slide-item"));
+    const prevBtn = document.getElementById("slide-prev");
+    const nextBtn = document.getElementById("slide-next");
+    const counter = document.getElementById("slide-counter");
+    let current = 0;
+    let timer = null;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((img, i) => {
+        img.classList.toggle("hidden", i !== current);
+      });
+      if (counter) {
+        counter.textContent = `${current + 1} / ${slides.length}`;
+      }
+    }
+
+    function stopSlideshow() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    function startSlideshow() {
+      stopSlideshow();
+      showSlide(current);
+      timer = setInterval(() => {
+        showSlide(current + 1);
+      }, 2500);
+    }
+
+    if (toggle && slides.length > 0) {
+      toggle.addEventListener("change", () => {
+        if (toggle.checked) {
+          current = 0;
+          startSlideshow();
+        } else {
+          stopSlideshow();
+        }
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          showSlide(current - 1);
+          if (toggle.checked) startSlideshow();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          showSlide(current + 1);
+          if (toggle.checked) startSlideshow();
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && toggle.checked) {
+          toggle.checked = false;
+          stopSlideshow();
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

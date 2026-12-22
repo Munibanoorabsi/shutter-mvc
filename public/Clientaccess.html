@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shutter | Client Access</title>
+ <link rel="stylesheet" href="/output.css"> <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<body class="min-h-screen bg-[#f7f7f5] text-[#333333]">
+  <header class="bg-white">
+    <div class="relative flex min-h-[112px] items-center justify-center px-4 py-5">
+      <a href="Home.html"
+         class="font-serif text-5xl italic text-[#333] max-sm:text-4xl">
+        Shutter
+      </a>
+      <div class="absolute right-5 top-5 flex items-center gap-2 text-[12px]">
+        <a href="https://www.pinterest.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Pinterest"
+           class="flex h-8 w-8 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#e60023]">
+          P
+        </a>
+        <a href="Instagram.html"
+           aria-label="Instagram"
+           class="flex h-8 w-8 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#e1306c]">
+          ◎
+        </a>
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Facebook"
+           class="flex h-8 w-8 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#1d4ed8]">
+          f
+        </a>
+        <div class="group relative flex items-center gap-1">
+          <form action="Clientaccess.html"
+                method="get"
+                class="hidden group-hover:block group-focus-within:block">
+            <input
+              type="search"
+              name="search"
+              placeholder="Search photos"
+              class="w-[125px] rounded-full border border-[#cccccc] bg-white px-3 py-1.5 text-[11px] text-[#333] outline-none focus:border-[#999]"
+            >
+          </form>
+          <a href="#"
+             aria-label="Search photos"
+             class="flex h-8 w-7 items-center justify-center text-[19px] text-[#555] transition hover:text-[#222]">
+            ⌕
+          </a>
+          <details class="relative">
+            <summary
+              aria-label="Search options"
+              class="list-none cursor-pointer px-0.5 text-[10px] text-black">
+              ▼
+            </summary>
+            <div class="absolute right-0 top-full z-50 mt-2 w-[190px] border border-[#dddddd] bg-white py-1 text-left text-[12px] text-[#333333] shadow-md">
+              <a href="Clientaccess.html?search_scope=photographer"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                This Photographer
+              </a>
+              <a href="Clientaccess.html?search_scope=all-photos-portfolio"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                All Photos &amp; Portfolio
+              </a>
+              <div class="my-1 border-t border-[#cccccc]"></div>
+              <a href="Wedding.html"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                Browse Portfolio
+              </a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+    <nav class="flex min-h-[37px] flex-wrap items-stretch justify-center bg-[#c4e0e2]">
+      <a href="Home.html"
+         class="flex items-center px-5 py-2 text-[14px] text-[#333] transition hover:bg-white hover:text-[#333]">
+        HOME
+      </a>
+      <div class="group relative">
+        <a href="Wedding.html"
+           class="flex items-center gap-1 px-5 py-2 text-[14px] text-[#333] transition group-hover:bg-white group-hover:text-[#333]">
+          PORTFOLIO <span class="text-[10px]">▼</span>
+        </a>
+        <div class="invisible absolute left-0 top-full z-30 min-w-[190px] bg-white opacity-0 shadow-md transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <a href="Wedding.html"
+             class="block px-5 py-3 text-[13px] text-[#333] transition hover:bg-[#c4e0e2]">
+            Weddings
+          </a>
+          <a href="Couples-Engagement.html"
+             class="block px-5 py-3 text-[13px] text-[#333] transition hover:bg-[#c4e0e2]">
+            Couple Engagements
+          </a>
+        </div>
+      </div>
+      <a href="Clientaccess.html"
+         class="flex items-center px-5 py-2 text-[14px] text-[#333] transition hover:bg-white hover:text-[#333]">
+        CLIENT ACCESS
+      </a>
+      <div class="group relative">
+        <a href="photographers.html"
+           class="flex items-center gap-1 px-5 py-2 text-[14px] text-[#333] transition group-hover:bg-white group-hover:text-[#333]">
+          THE PHOTOGRAPHERS <span class="text-[10px]">▼</span>
+        </a>
+        <div class="invisible absolute left-0 top-full z-30 min-w-[205px] bg-white opacity-0 shadow-md transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <a href="photographers.html"
+             class="block px-5 py-3 text-[13px] text-[#333] transition hover:bg-[#c4e0e2]">
+            The Photographers
+          </a>
+          <a href="contact.html"
+             class="block px-5 py-3 text-[13px] text-[#333] transition hover:bg-[#c4e0e2]">
+            Contact
+          </a>
+        </div>
+      </div>
+      <a href="Instagram.html"
+         class="flex items-center px-5 py-2 text-[14px] text-[#333] transition hover:bg-white hover:text-[#333]">
+        INSTAGRAM
+      </a>
+    </nav>
+  </header>
+  <main class="flex min-h-[610px] flex-col items-center px-5 pb-16 pt-16 text-center">
+    <div class="mb-3 w-full max-w-[390px]">
+      <svg
+        viewBox="0 0 400 430"
+        class="mx-auto h-auto w-full"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Shutter Bohemian Wedding Photography logo">
+        <text
+          x="92"
+          y="62"
+          fill="#303944"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="23"
+          font-weight="300"
+          letter-spacing="7">
+          SHUTTER
+        </text>
+        <g stroke="#303944" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+          <path d="M91 110H222L353 35" />
+          <path d="M91 110V204" />
+          <path d="M91 296V365H222L353 440" />
+          <path d="M91 204L22 245L91 286" />
+          <path d="M222 110L353 35" />
+          <path d="M222 365L353 440" />
+        </g>
+        <g stroke="#303944" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+          <path d="M24 245L353 50" />
+          <path d="M24 245L353 430" />
+        </g>
+        <path
+          d="M91 225 C78 225 73 234 73 245 C73 256 78 265 91 265"
+          stroke="#303944"
+          stroke-width="2"
+          fill="#f7f7f5" />
+        <circle cx="91" cy="245" r="6" fill="#303944" />
+        <g stroke="#303944" stroke-width="2" stroke-linejoin="miter">
+          <path d="M201 229L215 215H241L255 229L228 253L201 229Z" />
+          <path d="M201 229H255" />
+          <path d="M215 215L228 253L241 215" />
+          <path d="M215 215L228 229L241 215" />
+          <path d="M215 215L221 229L228 253" />
+          <path d="M241 215L235 229L228 253" />
+        </g>
+        <g stroke="#303944" stroke-width="2" stroke-linecap="square">
+          <path d="M172 239L185 235" />
+          <path d="M186 264L196 254" />
+          <path d="M214 275L217 263" />
+          <path d="M243 275L240 263" />
+          <path d="M260 254L270 264" />
+          <path d="M273 235L286 239" />
+        </g>
+        <g
+          fill="#303944"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="18"
+          font-weight="400">
+          <text x="91" y="389">BOHEMIAN</text>
+          <text x="91" y="410">WEDDING</text>
+          <text x="91" y="431">PHOTOGRAPHY</text>
+        </g>
+      </svg>
+    </div>
+    <p class="mt-7 max-w-xl text-[14px] leading-7 text-[#555555]">
+      Please type in 'gallery' to go directly to your proofing gallery.
+    </p>
+    <form action="Clientaccess.html"
+          method="get"
+          class="mt-7 flex w-full max-w-[330px] flex-col items-center">
+      <label for="gallery" class="mb-3 text-[12px] text-[#555555]">
+        Enter your Gallery ID:
+      </label>
+      <div class="flex w-full items-stretch">
+        <input
+          id="gallery"
+          name="gallery"
+          type="text"
+          required
+          placeholder="Gallery ID"
+          class="min-w-0 flex-1 border border-[#d4d4d4] bg-white px-3 py-2 text-[13px] text-[#333333] outline-none focus:border-[#c4e0e2]"
+        >
+        <button
+          type="submit"
+          class="ml-2 bg-[#c4e0e2] px-5 py-2 text-[12px] tracking-[0.08em] text-[#333] transition hover:bg-[#b3d6d9]">
+          GO
+        </button>
+      </div>
+    </form>
+    <p class="mt-16 text-[11px] text-[#777777]">
+      © Shutter
+    </p>
+  </main>
+  <footer class="bg-[#292929]">
+    <div class="relative mx-auto flex max-w-6xl items-center justify-center px-3 py-5">
+      <nav class="flex flex-wrap items-center justify-center">
+        <a href="Home.html"
+           class="px-4 py-3 text-[10px] tracking-[0.12em] text-[#c9c9c9] transition hover:text-[#eeeeee]">
+          HOME
+        </a>
+        <div class="group relative">
+          <a href="Wedding.html"
+             class="flex items-center gap-1 px-4 py-3 text-[10px] tracking-[0.12em] text-[#c9c9c9] transition group-hover:bg-white group-hover:text-[#222]">
+            PORTFOLIO <span class="text-[8px]">▼</span>
+          </a>
+          <div class="invisible absolute bottom-full left-0 z-30 min-w-[175px] bg-white opacity-0 shadow-md transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <a href="Wedding.html"
+               class="block px-4 py-3 text-[10px] tracking-[0.1em] text-[#222] transition hover:bg-white hover:text-[#222] active:bg-[#bdbdbd]">
+              WEDDINGS
+            </a>
+            <a href="Couples-Engagement.html"
+               class="block px-4 py-3 text-[10px] tracking-[0.1em] text-[#222] transition hover:bg-white hover:text-[#222] active:bg-[#bdbdbd]">
+              COUPLES &amp; ENGAGEMENT
+            </a>
+          </div>
+        </div>
+        <a href="Clientaccess.html"
+           class="px-4 py-3 text-[10px] tracking-[0.12em] text-[#c9c9c9] transition hover:text-[#eeeeee]">
+          CLIENT ACCESS
+        </a>
+        <div class="group relative">
+          <a href="photographers.html"
+             class="flex items-center gap-1 px-4 py-3 text-[10px] tracking-[0.12em] text-[#c9c9c9] transition group-hover:bg-white group-hover:text-[#222]">
+            THE PHOTOGRAPHERS <span class="text-[8px]">▼</span>
+          </a>
+          <div class="invisible absolute bottom-full left-0 z-30 min-w-[190px] bg-white opacity-0 shadow-md transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <a href="photographers.html"
+               class="block px-4 py-3 text-[10px] tracking-[0.1em] text-[#222] transition hover:bg-white hover:text-[#222] active:bg-[#bdbdbd]">
+              THE PHOTOGRAPHERS
+            </a>
+            <a href="contact.html"
+               class="block px-4 py-3 text-[10px] tracking-[0.1em] text-[#222] transition hover:bg-white hover:text-[#222] active:bg-[#bdbdbd]">
+              CONTACT
+            </a>
+          </div>
+        </div>
+        <a href="Instagram.html"
+           class="px-4 py-3 text-[10px] tracking-[0.12em] text-[#c9c9c9] transition hover:text-[#eeeeee]">
+          INSTAGRAM
+        </a>
+      </nav>
+      <div class="absolute right-3 top-1/2 flex -translate-y-1/2 items-center gap-2 text-[12px] max-lg:static max-lg:ml-2 max-lg:translate-y-0">
+        <a href="https://www.pinterest.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Pinterest"
+           class="flex h-7 w-7 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#e60023]">
+          P
+        </a>
+        <a href="Instagram.html"
+           aria-label="Instagram"
+           class="flex h-7 w-7 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#e1306c]">
+          ◎
+        </a>
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Facebook"
+           class="flex h-7 w-7 items-center justify-center bg-[#454545] text-white transition-colors hover:bg-[#1d4ed8]">
+          f
+        </a>
+        <div class="group relative flex items-center gap-1">
+          <form action="Clientaccess.html"
+                method="get"
+                class="hidden group-hover:block group-focus-within:block">
+            <input
+              type="search"
+              name="search"
+              placeholder="Search photos"
+              class="w-[115px] rounded-full border border-[#cccccc] bg-white px-3 py-1.5 text-[11px] text-[#333] outline-none focus:border-[#999]"
+            >
+          </form>
+          <a href="#"
+             aria-label="Search photos"
+             class="flex h-7 w-6 items-center justify-center text-[18px] text-[#c9c9c9] transition hover:text-white">
+            ⌕
+          </a>
+          <details class="relative">
+            <summary
+              aria-label="Search options"
+              class="list-none cursor-pointer px-0.5 text-[10px] text-[#c9c9c9] hover:text-white">
+              ▼
+            </summary>
+            <div class="absolute bottom-full right-0 z-50 mb-2 w-[190px] border border-[#dddddd] bg-white py-1 text-left text-[12px] text-[#333333] shadow-md">
+              <a href="Clientaccess.html?search_scope=photographer"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                This Photographer
+              </a>
+              <a href="Clientaccess.html?search_scope=all-photos-portfolio"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                All Photos &amp; Portfolio
+              </a>
+              <div class="my-1 border-t border-[#cccccc]"></div>
+              <a href="Wedding.html"
+                 class="block px-3 py-2 hover:bg-[#eeeeee]">
+                Browse Portfolio
+              </a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 px-4 py-4 text-center text-[10px] text-[#c9c9c9]">
+      <a href="https://www.zenfolio.com/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="underline transition hover:text-white">
+        Powered by Zenfolio
+      </a>
+      <span class="mx-3"></span>
+      <a href="https://zenfolio.com/termsofuse/"
+         class="underline transition hover:text-white">
+        User Agreement
+      </a>
+      <span class="mx-3"></span>
+      <a href="https://zenfolio.com/cookies/"
+         class="underline transition hover:text-white">
+        Cookies Setting
+      </a>
+    </div>
+  </footer>
+<script src="/js/app.js"></script>
+</body>
+</html>
+

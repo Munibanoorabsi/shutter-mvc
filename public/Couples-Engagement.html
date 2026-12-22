@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shutter -Couples/ Engagement</title>
+<link rel="stylesheet" href="/output.css"> <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<body class="bg-gray-100 text-gray-800">
+<header class="bg-white">
+<div class="relative flex h-28 items-center justify-center">
+<a href="Home.html" class="font-serif text-5xl italic">Shutter</a>
+<div class="absolute right-5 top-8 flex items-center gap-2">
+<a href="https://pinterest.com"  class="flex h-7 w-7 items-center justify-center bg-gray-800 hover:bg-red-600 font-bold text-white">P</a>
+<a href="Instagram.html" class="flex h-7 w-7 items-center justify-center bg-gray-800 hover:bg-pink-500 font-bold text-white">◎</a>
+<a href="https://facebook.com" target="_blank" class="flex h-7 w-7 items-center justify-center bg-gray-800 hover:bg-blue-900 font-bold text-white">f</a>
+<div class="group relative">
+<a href="#search" class="px-2 text-2xl" aria-label="Search">⌕</a>
+<div id="search" class="absolute right-0 top-9 z-20 hidden w-64 bg-white p-3 shadow-lg group-hover:block group-focus-within:block">
+<form action="#gallery" method="get" class="flex items-center gap-2">
+<input type="search" name="q" placeholder="Search photos..." class="w-full min-w-0 rounded-full border border-gray-300 px-3 py-2 text-sm outline-none">
+<button type="submit" class="rounded-full bg-[#c4e0e2] px-3 py-2 text-sm">Search</button>
+</form>
+<div class="relative mt-2">
+<input type="checkbox" id="search-options-toggle" class="peer sr-only">
+<label for="search-options-toggle" class="block cursor-pointer border border-gray-200 px-3 py-2 text-right text-sm">▼</label>
+<div class="absolute right-0 top-full z-30 hidden w-64 bg-white text-sm shadow-lg peer-checked:block">
+<a href="#gallery" class="block whitespace-nowrap px-4 py-3 hover:bg-gray-100">This Photographer<br>All Photos On Zenfolio</a>
+<hr class="border-gray-300">
+<a href="https://zenfolio.com" target="_blank" class="block whitespace-nowrap px-4 py-3 hover:bg-gray-100">Browse Zenfolio</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<nav class="flex flex-wrap items-center justify-center bg-[#c4e0e2]">
+<a href="Home.html" class="px-6 py-3 text-sm">HOME</a>
+<div class="group relative">
+<a href="#gallery" class="block px-6 py-3 text-sm">PORTFOLIO <span>▼</span></a>
+<div class="absolute left-0 top-full z-20 hidden w-52 bg-white text-gray-800 shadow-lg group-hover:block">
+<a href="Wedding.html" class="block px-4 py-3 hover:bg-gray-100">Weddings</a>
+<a href="Couples-Engagement.html" class="block px-4 py-3 hover:bg-gray-100">Couple Engagements</a>
+</div>
+</div>
+<a href="Clientaccess.html" class="px-6 py-3 text-sm">CLIENT ACCESS</a>
+<div class="group relative">
+<a href="#photographers" class="block px-6 py-3 text-sm">THE PHOTOGRAPHERS <span>▼</span></a>
+<div class="absolute left-0 top-full z-20 hidden w-52 bg-white text-gray-800 shadow-lg group-hover:block">
+<a href="#photographers" class="block px-4 py-3 hover:bg-gray-100">The Photographers</a>
+<a href="#contact" class="block px-4 py-3 hover:bg-gray-100">Contact</a>
+</div>
+</div>
+<a href="Instagram.html" class="px-6 py-3 text-sm">INSTAGRAM</a>
+</nav>
+</header>
+<main class="mx-auto max-w-6xl px-4 py-7">
+<div class="mb-5">
+<input type="checkbox" id="select-toggle" class="peer sr-only">
+<div class="flex flex-wrap items-center justify-between gap-3 peer-checked:hidden">
+<div class="text-sm">ENGAGEMENT</div>
+<div class="flex items-center gap-2">
+<label for="select-toggle" class="cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">SELECT PHOTOS</label>
+<div class="relative">
+<input type="checkbox" id="share-toggle" class="peer sr-only">
+<label for="share-toggle" class="block cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">SHARE</label>
+<div class="absolute right-0 top-full z-40 mt-2 hidden w-96 max-w-[90vw] border border-gray-300 bg-white text-gray-800 shadow-xl peer-checked:block">
+<div class="flex border-b border-gray-300">
+<div class="w-1/2 border-r border-gray-300 bg-gray-100 px-2 py-3 text-center text-sm">Share Gallery</div>
+<a href="#slideshow" class="w-1/2 px-2 py-3 text-center text-sm text-gray-600">Share Slide Show</a>
+</div>
+<div class="p-4">
+<div class="bg-gray-600 px-3 py-3 text-base font-semibold text-white">Link to Gallery</div>
+<p class="mt-4 text-sm text-gray-600">Copy and paste the link to this gallery:</p>
+<input type="text" readonly value="https://www.livefreephoto.com/portraits" class="mt-1 w-full border border-gray-300 px-2 py-2 text-sm text-gray-700">
+<div class="mt-5 bg-gray-600 px-3 py-3 text-base font-semibold text-white">Share via...</div>
+<div class="mt-4 flex items-center justify-center gap-6">
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.livefreephoto.com%2Fportraits" target="_blank" class="flex flex-col items-center">
+<span class="flex h-16 w-16 items-center justify-center rounded-lg bg-blue-600 text-5xl font-bold text-white">f</span>
+<span class="mt-2 text-sm text-gray-500">Facebook</span>
+</a>
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.livefreephoto.com%2Fportraits" target="_blank" class="flex flex-col items-center">
+<span class="flex h-16 w-16 items-center justify-center rounded-lg bg-cyan-500 text-4xl font-bold text-white">♥</span>
+<span class="mt-2 text-sm text-gray-500">Twitter</span>
+</a>
+<a href="mailto:?subject=Engagement%20Photos&body=https%3A%2F%2Fwww.livefreephoto.com%2Fportraits" class="flex flex-col items-center">
+<span class="flex h-16 w-16 items-center justify-center rounded-lg bg-gray-600 text-4xl text-white">✉</span>
+<span class="mt-2 text-sm text-gray-500">Email</span>
+</a>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-gray-300 px-4 py-3">
+<span class="text-sm text-gray-400">© Shutter</span>
+<label for="share-toggle" class="cursor-pointer border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">CLOSE</label>
+</div>
+</div>
+</div>
+<div class="relative">
+<input type="checkbox" id="slideshow-toggle" class="peer sr-only">
+<label for="slideshow-toggle" class="block cursor-pointer rounded-sm border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">▶ SLIDESHOW</label>
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-black bg-opacity-95 peer-checked:flex">
+<label for="slideshow-toggle" class="absolute right-6 top-3 cursor-pointer text-4xl text-white">×</label>
+<div class="flex h-4/5 w-full items-center gap-5 overflow-x-auto px-6">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1400" alt="Slideshow photo 1" class="h-full w-4/5 flex-shrink-0 object-contain">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1400" alt="Slideshow photo 2" class="h-full w-4/5 flex-shrink-0 object-contain">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1400" alt="Slideshow photo 3" class="h-full w-4/5 flex-shrink-0 object-contain">
+<img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1400" alt="Slideshow photo 4" class="h-full w-4/5 flex-shrink-0 object-contain">
+<img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=1400" alt="Slideshow photo 5" class="h-full w-4/5 flex-shrink-0 object-contain">
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hidden flex-wrap justify-end gap-2 peer-checked:flex">
+<label class="cursor-pointer border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">ADD TO FAVORITES</label>
+<label class="cursor-pointer border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">DOWNLOAD</label>
+<label for="select-toggle" class="cursor-pointer border border-[#a8d1d4] bg-[#c4e0e2] px-4 py-2 text-xs">CANCEL</label>
+</div>
+<div class="mt-4 hidden flex-wrap items-center justify-between gap-2 text-sm peer-checked:flex">
+<div><span class="text-teal-700 underline">Select All</span><span class="mx-1">|</span><span class="text-teal-700 underline">None</span></div>
+<div class="font-medium">CLICK PHOTOS TO SELECT</div>
+<div class="text-gray-700">0 of 15 selected</div>
+</div>
+</div>
+<section id="gallery" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<a href="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Engagement photo 1" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Engagement photo 2" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Engagement photo 3" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=700" alt="Engagement photo 4" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=700" alt="Engagement photo 5" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700" alt="Engagement photo 6" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1529636798458-92182e662485?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=700" alt="Engagement photo 7" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700" alt="Engagement photo 8" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=700" alt="Engagement photo 9" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=700" alt="Engagement photo 10" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?w=700" alt="Engagement photo 11" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700" alt="Engagement photo 12" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Engagement photo 13" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700" alt="Engagement photo 14" class="h-64 w-full object-cover"></a>
+<a href="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700" alt="Engagement photo 15" class="h-64 w-full object-cover"></a>
+</section>
+<section id="favorites" class="mt-8 bg-[#e3f0f0] p-4">
+<h2 class="text-lg font-bold">Favorites</h2>
+<p class="mt-2 text-sm">Your favorite photos will appear here.</p>
+</section>
+<div id="client"></div>
+<div id="photographers"></div>
+<div id="contact"></div>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>
